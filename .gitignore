@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.egg-info/
+# generated artefacts that ARE committed on purpose: data/ukpay.db, data/processed/, reports/, docs/index.html
